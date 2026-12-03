@@ -42,7 +42,7 @@ a:hover { color: #134478; text-decoration: underline; }
   padding: 6px 12px;
 }
 .side-block { display: flex; flex-direction: column; border-top: 1px solid #e3e6ea; padding-top: 8px; }
-.nav-link { display: flex; align-items: center; min-height: 44px; font-size: 16px; font-weight: 500; }
+.nav-link { display: flex; align-items: center; min-height: 44px; font-size: 14px; font-weight: 500; }
 .nav-link.current { font-weight: 700; color: #1c1f23; }
 .contact-link { display: flex; align-items: center; gap: 10px; min-height: 44px; font-size: 14px; }
 
